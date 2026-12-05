@@ -1,0 +1,17 @@
+command_id: 6A2.682.22D8D6|fc=1
+test_cases:
+- expected_values:
+    MOKKA_DRIVE_MOTOR_CLT_T: 6
+  response: 6820562D8D60006
+- expected_values:
+    MOKKA_DRIVE_MOTOR_CLT_T: 10
+  response: 6820562D8D6000A
+- expected_values:
+    MOKKA_DRIVE_MOTOR_CLT_T: 13
+  response: 6820562D8D6000D
+- expected_values:
+    MOKKA_DRIVE_MOTOR_CLT_T: 16
+  response: 6820562D8D60010
+- expected_values:
+    MOKKA_DRIVE_MOTOR_CLT_T: 17
+  response: 6820562D8D60011

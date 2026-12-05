@@ -1,0 +1,23 @@
+command_id: 6B4.694.22D816|fc=1
+test_cases:
+- expected_values:
+    MOKKA_BAT_DC_CURRENT: -112.51562
+  response: 6940762D81600010FDF
+- expected_values:
+    MOKKA_BAT_DC_CURRENT: -112.07812
+  response: 6940762D81600010FFB
+- expected_values:
+    MOKKA_BAT_DC_CURRENT: -9.90625
+  response: 6940762D81600012986
+- expected_values:
+    MOKKA_BAT_DC_CURRENT: 2.17188
+  response: 6940762D81600012C8B
+- expected_values:
+    MOKKA_BAT_DC_CURRENT: 13.3125
+  response: 6940762D81600012F54
+- expected_values:
+    MOKKA_BAT_DC_CURRENT: 20.4375
+  response: 6940762D8160001311C
+- expected_values:
+    MOKKA_BAT_DC_CURRENT: 27.07812
+  response: 6940762D816000132C5

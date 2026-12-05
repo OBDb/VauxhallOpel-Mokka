@@ -1,0 +1,11 @@
+command_id: 6A2.682.22D434|fc=1
+test_cases:
+- expected_values:
+    MOKKA_AAT: 0
+  response: 6820462D43400
+- expected_values:
+    MOKKA_AAT: 1
+  response: 6820462D43401
+- expected_values:
+    MOKKA_AAT: 2
+  response: 6820462D43402

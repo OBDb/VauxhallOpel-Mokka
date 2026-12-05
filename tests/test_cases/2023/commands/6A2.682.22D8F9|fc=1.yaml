@@ -1,0 +1,26 @@
+command_id: 6A2.682.22D8F9|fc=1
+test_cases:
+- expected_values:
+    MOKKA_TRACTION_CIRCUIT_ECT: 10.3
+  response: 6820562D8F90067
+- expected_values:
+    MOKKA_TRACTION_CIRCUIT_ECT: 12.3
+  response: 6820562D8F9007B
+- expected_values:
+    MOKKA_TRACTION_CIRCUIT_ECT: 12.9
+  response: 6820562D8F90081
+- expected_values:
+    MOKKA_TRACTION_CIRCUIT_ECT: 13
+  response: 6820562D8F90082
+- expected_values:
+    MOKKA_TRACTION_CIRCUIT_ECT: 13.1
+  response: 6820562D8F90083
+- expected_values:
+    MOKKA_TRACTION_CIRCUIT_ECT: 16.5
+  response: 6820562D8F900A5
+- expected_values:
+    MOKKA_TRACTION_CIRCUIT_ECT: 16.6
+  response: 6820562D8F900A6
+- expected_values:
+    MOKKA_TRACTION_CIRCUIT_ECT: 17.1
+  response: 6820562D8F900AB

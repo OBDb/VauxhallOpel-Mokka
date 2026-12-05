@@ -1,0 +1,20 @@
+command_id: 6A2.682.22D8CE|fc=1
+test_cases:
+- expected_values:
+    MOKKA_DC_DC_CONV_T: 9
+  response: 6820562D8CE0009
+- expected_values:
+    MOKKA_DC_DC_CONV_T: 12
+  response: 6820562D8CE000C
+- expected_values:
+    MOKKA_DC_DC_CONV_T: 13
+  response: 6820562D8CE000D
+- expected_values:
+    MOKKA_DC_DC_CONV_T: 16
+  response: 6820562D8CE0010
+- expected_values:
+    MOKKA_DC_DC_CONV_T: 17
+  response: 6820562D8CE0011
+- expected_values:
+    MOKKA_DC_DC_CONV_T: 18
+  response: 6820562D8CE0012

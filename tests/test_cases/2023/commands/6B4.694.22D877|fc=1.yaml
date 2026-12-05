@@ -1,0 +1,14 @@
+command_id: 6B4.694.22D877|fc=1
+test_cases:
+- expected_values:
+    MOKKA_BAT_AVG_T: 30
+  response: 6940462D87746
+- expected_values:
+    MOKKA_BAT_AVG_T: 31
+  response: 6940462D87747
+- expected_values:
+    MOKKA_BAT_AVG_T: 33
+  response: 6940462D87749
+- expected_values:
+    MOKKA_BAT_AVG_T: 34
+  response: 6940462D8774A

@@ -1,0 +1,11 @@
+command_id: 6A2.682.22D802|fc=1
+test_cases:
+- expected_values:
+    MOKKA_VSS_ESP: 0
+  response: 6820562D8020000
+- expected_values:
+    MOKKA_VSS_ESP: 54.67619
+  response: 6820562D8021B57
+- expected_values:
+    MOKKA_VSS_ESP: 54.90274
+  response: 6820562D8021B74

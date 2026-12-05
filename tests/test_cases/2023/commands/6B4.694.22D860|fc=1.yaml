@@ -1,0 +1,5 @@
+command_id: 6B4.694.22D860|fc=1
+test_cases:
+- expected_values:
+    MOKKA_HVBAT_SOH: 94.25
+  response: 6940662D8600105E4

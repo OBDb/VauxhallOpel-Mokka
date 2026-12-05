@@ -1,0 +1,11 @@
+command_id: 6B4.694.22D817|fc=1
+test_cases:
+- expected_values:
+    MOKKA_BAT_MAX_UNIT_T: 34
+  response: 6940462D8174A
+- expected_values:
+    MOKKA_BAT_MAX_UNIT_T: 37
+  response: 6940462D8174D
+- expected_values:
+    MOKKA_BAT_MAX_UNIT_T: 38
+  response: 6940462D8174E

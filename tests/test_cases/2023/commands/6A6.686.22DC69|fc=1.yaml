@@ -1,0 +1,20 @@
+command_id: 6A6.686.22DC69|fc=1
+test_cases:
+- expected_values:
+    MOKKA_ELEC_MACHINE_TQ_REDUCTION: 0
+  response: 6860562DC690000
+- expected_values:
+    MOKKA_ELEC_MACHINE_TQ_REDUCTION: 15.5625
+  response: 6860562DC6900F9
+- expected_values:
+    MOKKA_ELEC_MACHINE_TQ_REDUCTION: 22.625
+  response: 6860562DC69016A
+- expected_values:
+    MOKKA_ELEC_MACHINE_TQ_REDUCTION: 30
+  response: 6860562DC6901E0
+- expected_values:
+    MOKKA_ELEC_MACHINE_TQ_REDUCTION: 36.3125
+  response: 6860562DC690245
+- expected_values:
+    MOKKA_ELEC_MACHINE_TQ_REDUCTION: 101.4375
+  response: 6860562DC690657

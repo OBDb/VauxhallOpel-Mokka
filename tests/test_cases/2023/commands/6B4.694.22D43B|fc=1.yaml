@@ -1,0 +1,14 @@
+command_id: 6B4.694.22D43B|fc=1
+test_cases:
+- expected_values:
+    MOKKA_HIGHEST_V_CELL: 2
+  response: 6940462D43B01
+- expected_values:
+    MOKKA_HIGHEST_V_CELL: 3
+  response: 6940462D43B02
+- expected_values:
+    MOKKA_HIGHEST_V_CELL: 6
+  response: 6940462D43B05
+- expected_values:
+    MOKKA_HIGHEST_V_CELL: 53
+  response: 6940462D43B34

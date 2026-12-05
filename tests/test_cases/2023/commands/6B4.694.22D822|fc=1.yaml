@@ -1,0 +1,17 @@
+command_id: 6B4.694.22D822|fc=1
+test_cases:
+- expected_values:
+    MOKKA_SERVICE_CELL_V: 13.444
+  response: 6940562D8223484
+- expected_values:
+    MOKKA_SERVICE_CELL_V: 13.458
+  response: 6940562D8223492
+- expected_values:
+    MOKKA_SERVICE_CELL_V: 14.478
+  response: 6940562D822388E
+- expected_values:
+    MOKKA_SERVICE_CELL_V: 14.505
+  response: 6940562D82238A9
+- expected_values:
+    MOKKA_SERVICE_CELL_V: 14.519
+  response: 6940562D82238B7

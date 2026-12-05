@@ -1,0 +1,17 @@
+command_id: 6B4.694.22D87D|fc=1
+test_cases:
+- expected_values:
+    MOKKA_BAT_MIN_UNIT_T: 28
+  response: 6940462D87D44
+- expected_values:
+    MOKKA_BAT_MIN_UNIT_T: 29
+  response: 6940462D87D45
+- expected_values:
+    MOKKA_BAT_MIN_UNIT_T: 30
+  response: 6940462D87D46
+- expected_values:
+    MOKKA_BAT_MIN_UNIT_T: 31
+  response: 6940462D87D47
+- expected_values:
+    MOKKA_BAT_MIN_UNIT_T: 32
+  response: 6940462D87D48

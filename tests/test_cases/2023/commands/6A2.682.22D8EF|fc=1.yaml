@@ -1,0 +1,14 @@
+command_id: 6A2.682.22D8EF|fc=1
+test_cases:
+- expected_values:
+    MOKKA_BAT_T: 30
+  response: 6820462D8EF1E
+- expected_values:
+    MOKKA_BAT_T: 33
+  response: 6820462D8EF21
+- expected_values:
+    MOKKA_BAT_T: 34
+  response: 6820462D8EF22
+- expected_values:
+    MOKKA_BAT_T: 35
+  response: 6820462D8EF23

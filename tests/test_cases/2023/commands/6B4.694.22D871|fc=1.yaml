@@ -1,0 +1,23 @@
+command_id: 6B4.694.22D871|fc=1
+test_cases:
+- expected_values:
+    MOKKA_MAX_POWER_BAT_CAN_10: -142.99941
+  response: 6940762D8710000B283
+- expected_values:
+    MOKKA_MAX_POWER_BAT_CAN_10: -139.42933
+  response: 6940762D8710000B44C
+- expected_values:
+    MOKKA_MAX_POWER_BAT_CAN_10: -137.08573
+  response: 6940762D8710000B578
+- expected_values:
+    MOKKA_MAX_POWER_BAT_CAN_10: -136.56232
+  response: 6940762D8710000B5BB
+- expected_values:
+    MOKKA_MAX_POWER_BAT_CAN_10: -112.0717
+  response: 6940762D8710000C1FA
+- expected_values:
+    MOKKA_MAX_POWER_BAT_CAN_10: -110.2437
+  response: 6940762D8710000C2E4
+- expected_values:
+    MOKKA_MAX_POWER_BAT_CAN_10: -107.90791
+  response: 6940762D8710000C40F

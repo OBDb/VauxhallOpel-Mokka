@@ -1,0 +1,23 @@
+command_id: 6B4.694.22D86F|fc=1
+test_cases:
+- expected_values:
+    MOKKA_HVBAT_MIN_VOLT: 3858
+  response: 6940562D86F0F12
+- expected_values:
+    MOKKA_HVBAT_MIN_VOLT: 3899
+  response: 6940562D86F0F3B
+- expected_values:
+    MOKKA_HVBAT_MIN_VOLT: 3908
+  response: 6940562D86F0F44
+- expected_values:
+    MOKKA_HVBAT_MIN_VOLT: 3928
+  response: 6940562D86F0F58
+- expected_values:
+    MOKKA_HVBAT_MIN_VOLT: 3942
+  response: 6940562D86F0F66
+- expected_values:
+    MOKKA_HVBAT_MIN_VOLT: 3947
+  response: 6940562D86F0F6B
+- expected_values:
+    MOKKA_HVBAT_MIN_VOLT: 3962
+  response: 6940562D86F0F7A

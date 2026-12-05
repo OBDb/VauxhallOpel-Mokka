@@ -1,0 +1,14 @@
+command_id: 6A2.682.22D49C|fc=1
+test_cases:
+- expected_values:
+    MOKKA_ODO_6A2: 109706
+  response: 6820662D49C01AC8A
+- expected_values:
+    MOKKA_ODO_6A2: 109707
+  response: 6820662D49C01AC8B
+- expected_values:
+    MOKKA_ODO_6A2: 109824
+  response: 6820662D49C01AD00
+- expected_values:
+    MOKKA_ODO_6A2: 109825
+  response: 6820662D49C01AD01

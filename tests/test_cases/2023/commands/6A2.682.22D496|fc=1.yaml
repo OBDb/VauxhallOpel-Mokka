@@ -1,0 +1,8 @@
+command_id: 6A2.682.22D496|fc=1
+test_cases:
+- expected_values:
+    MOKKA_SERVICE_BAT_T: 5
+  response: 6820562D496000A
+- expected_values:
+    MOKKA_SERVICE_BAT_T: 6
+  response: 6820562D496000C

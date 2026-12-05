@@ -1,0 +1,23 @@
+command_id: 6B4.694.22D43D|fc=1
+test_cases:
+- expected_values:
+    MOKKA_AVG_CELL_V: 3.865
+  response: 6940562D43D0F19
+- expected_values:
+    MOKKA_AVG_CELL_V: 3.921
+  response: 6940562D43D0F51
+- expected_values:
+    MOKKA_AVG_CELL_V: 3.925
+  response: 6940562D43D0F55
+- expected_values:
+    MOKKA_AVG_CELL_V: 3.951
+  response: 6940562D43D0F6F
+- expected_values:
+    MOKKA_AVG_CELL_V: 3.955
+  response: 6940562D43D0F73
+- expected_values:
+    MOKKA_AVG_CELL_V: 3.972
+  response: 6940562D43D0F84
+- expected_values:
+    MOKKA_AVG_CELL_V: 3.976
+  response: 6940562D43D0F88

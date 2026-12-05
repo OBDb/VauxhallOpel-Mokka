@@ -1,0 +1,14 @@
+command_id: 6B4.694.22D47A|fc=1
+test_cases:
+- expected_values:
+    MOKKA_BAT_INSULATION_RES: 2626
+  response: 6940762D47A00000A42
+- expected_values:
+    MOKKA_BAT_INSULATION_RES: 38769
+  response: 6940762D47A00009771
+- expected_values:
+    MOKKA_BAT_INSULATION_RES: 54184
+  response: 6940762D47A0000D3A8
+- expected_values:
+    MOKKA_BAT_INSULATION_RES: 60000
+  response: 6940762D47A0000EA60

@@ -1,0 +1,17 @@
+command_id: 6A6.686.22DC00|fc=1
+test_cases:
+- expected_values:
+    MOKKA_MOTOR_SPD: 0
+  response: 6860562DC000000
+- expected_values:
+    MOKKA_MOTOR_SPD: 578
+  response: 6860562DC000242
+- expected_values:
+    MOKKA_MOTOR_SPD: 611
+  response: 6860562DC000263
+- expected_values:
+    MOKKA_MOTOR_SPD: 1817
+  response: 6860562DC000719
+- expected_values:
+    MOKKA_MOTOR_SPD: 3688
+  response: 6860562DC000E68

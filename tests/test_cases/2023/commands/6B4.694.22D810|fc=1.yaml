@@ -1,0 +1,23 @@
+command_id: 6B4.694.22D810|fc=1
+test_cases:
+- expected_values:
+    MOKKA_HVBAT_SOC_RAW: 66.04297
+  response: 6940562D8108416
+- expected_values:
+    MOKKA_HVBAT_SOC_RAW: 69.81836
+  response: 6940562D8108BA3
+- expected_values:
+    MOKKA_HVBAT_SOC_RAW: 72.86328
+  response: 6940562D81091BA
+- expected_values:
+    MOKKA_HVBAT_SOC_RAW: 73.13086
+  response: 6940562D8109243
+- expected_values:
+    MOKKA_HVBAT_SOC_RAW: 84.10938
+  response: 6940562D810A838
+- expected_values:
+    MOKKA_HVBAT_SOC_RAW: 84.28516
+  response: 6940562D810A892
+- expected_values:
+    MOKKA_HVBAT_SOC_RAW: 84.54492
+  response: 6940562D810A917

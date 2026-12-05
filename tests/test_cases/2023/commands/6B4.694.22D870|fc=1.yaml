@@ -1,0 +1,23 @@
+command_id: 6B4.694.22D870|fc=1
+test_cases:
+- expected_values:
+    MOKKA_HVBAT_MAX_VOLT: 3869
+  response: 6940562D8700F1D
+- expected_values:
+    MOKKA_HVBAT_MAX_VOLT: 3929
+  response: 6940562D8700F59
+- expected_values:
+    MOKKA_HVBAT_MAX_VOLT: 3931
+  response: 6940562D8700F5B
+- expected_values:
+    MOKKA_HVBAT_MAX_VOLT: 3958
+  response: 6940562D8700F76
+- expected_values:
+    MOKKA_HVBAT_MAX_VOLT: 3959
+  response: 6940562D8700F77
+- expected_values:
+    MOKKA_HVBAT_MAX_VOLT: 3966
+  response: 6940562D8700F7E
+- expected_values:
+    MOKKA_HVBAT_MAX_VOLT: 3979
+  response: 6940562D8700F8B

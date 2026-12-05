@@ -1,0 +1,14 @@
+command_id: 6A6.686.22DC6A|fc=1
+test_cases:
+- expected_values:
+    MOKKA_INVERTER_T_ESTIMATED: 10.03125
+  response: 6860562DC6A0282
+- expected_values:
+    MOKKA_INVERTER_T_ESTIMATED: 24.14062
+  response: 6860562DC6A0609
+- expected_values:
+    MOKKA_INVERTER_T_ESTIMATED: 29.85938
+  response: 6860562DC6A0777
+- expected_values:
+    MOKKA_INVERTER_T_ESTIMATED: 30.21875
+  response: 6860562DC6A078E

@@ -1,0 +1,20 @@
+command_id: 6A2.682.22D8D9|fc=1
+test_cases:
+- expected_values:
+    MOKKA_DRIVE_MOTOR_POWER: 0
+  response: 6820562D8D90000
+- expected_values:
+    MOKKA_DRIVE_MOTOR_POWER: 400
+  response: 6820562D8D90004
+- expected_values:
+    MOKKA_DRIVE_MOTOR_POWER: 900
+  response: 6820562D8D90009
+- expected_values:
+    MOKKA_DRIVE_MOTOR_POWER: 1800
+  response: 6820562D8D90012
+- expected_values:
+    MOKKA_DRIVE_MOTOR_POWER: 6100
+  response: 6820562D8D9003D
+- expected_values:
+    MOKKA_DRIVE_MOTOR_POWER: 7500
+  response: 6820562D8D9004B

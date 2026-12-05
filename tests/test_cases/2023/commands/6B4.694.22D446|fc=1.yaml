@@ -1,0 +1,8 @@
+command_id: 6B4.694.22D446|fc=1
+test_cases:
+- expected_values:
+    MOKKA_BAT_MIN_UNIT_T_NUMBER: 2
+  response: 6940462D44601
+- expected_values:
+    MOKKA_BAT_MIN_UNIT_T_NUMBER: 38
+  response: 6940462D44625

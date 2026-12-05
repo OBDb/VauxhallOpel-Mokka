@@ -1,0 +1,23 @@
+command_id: 6B4.694.22D438|fc=1
+test_cases:
+- expected_values:
+    MOKKA_CELL_V_SUMM: 417.375
+  response: 6940562D4381A16
+- expected_values:
+    MOKKA_CELL_V_SUMM: 423.5
+  response: 6940562D4381A78
+- expected_values:
+    MOKKA_CELL_V_SUMM: 423.75
+  response: 6940562D4381A7C
+- expected_values:
+    MOKKA_CELL_V_SUMM: 426.6875
+  response: 6940562D4381AAB
+- expected_values:
+    MOKKA_CELL_V_SUMM: 427.1875
+  response: 6940562D4381AB3
+- expected_values:
+    MOKKA_CELL_V_SUMM: 427.9375
+  response: 6940562D4381ABF
+- expected_values:
+    MOKKA_CELL_V_SUMM: 429.4375
+  response: 6940562D4381AD7

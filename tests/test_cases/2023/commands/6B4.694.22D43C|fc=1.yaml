@@ -1,0 +1,5 @@
+command_id: 6B4.694.22D43C|fc=1
+test_cases:
+- expected_values:
+    MOKKA_LOWEST_V_CELL_NUMBER: 95
+  response: 6940462D43C5E

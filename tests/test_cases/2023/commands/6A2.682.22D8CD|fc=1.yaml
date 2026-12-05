@@ -1,0 +1,17 @@
+command_id: 6A2.682.22D8CD|fc=1
+test_cases:
+- expected_values:
+    MOKKA_DRIVE_MOTOR_STATOR_T: 19
+  response: 6820562D8CD0013
+- expected_values:
+    MOKKA_DRIVE_MOTOR_STATOR_T: 20
+  response: 6820562D8CD0014
+- expected_values:
+    MOKKA_DRIVE_MOTOR_STATOR_T: 22
+  response: 6820562D8CD0016
+- expected_values:
+    MOKKA_DRIVE_MOTOR_STATOR_T: 25
+  response: 6820562D8CD0019
+- expected_values:
+    MOKKA_DRIVE_MOTOR_STATOR_T: 26
+  response: 6820562D8CD001A

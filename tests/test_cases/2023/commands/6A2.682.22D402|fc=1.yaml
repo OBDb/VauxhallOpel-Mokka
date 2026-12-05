@@ -1,0 +1,20 @@
+command_id: 6A2.682.22D402|fc=1
+test_cases:
+- expected_values:
+    MOKKA_VSS: 0
+  response: 6820562D4020000
+- expected_values:
+    MOKKA_VSS: 1.64844
+  response: 6820562D40200D3
+- expected_values:
+    MOKKA_VSS: 6.63281
+  response: 6820562D4020351
+- expected_values:
+    MOKKA_VSS: 10.00781
+  response: 6820562D4020501
+- expected_values:
+    MOKKA_VSS: 26.4375
+  response: 6820562D4020D38
+- expected_values:
+    MOKKA_VSS: 54.6875
+  response: 6820562D4021B58

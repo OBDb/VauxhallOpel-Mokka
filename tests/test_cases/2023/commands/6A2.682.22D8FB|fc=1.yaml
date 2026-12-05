@@ -1,0 +1,29 @@
+command_id: 6A2.682.22D8FB|fc=1
+test_cases:
+- expected_values:
+    MOKKA_ECT: 15.1
+  response: 6820562D8FB0097
+- expected_values:
+    MOKKA_ECT: 31.2
+  response: 6820562D8FB0138
+- expected_values:
+    MOKKA_ECT: 33
+  response: 6820562D8FB014A
+- expected_values:
+    MOKKA_ECT: 34.6
+  response: 6820562D8FB015A
+- expected_values:
+    MOKKA_ECT: 35.2
+  response: 6820562D8FB0160
+- expected_values:
+    MOKKA_ECT: 37.4
+  response: 6820562D8FB0176
+- expected_values:
+    MOKKA_ECT: 40.3
+  response: 6820562D8FB0193
+- expected_values:
+    MOKKA_ECT: 41.2
+  response: 6820562D8FB019C
+- expected_values:
+    MOKKA_ECT: 47.1
+  response: 6820562D8FB01D7

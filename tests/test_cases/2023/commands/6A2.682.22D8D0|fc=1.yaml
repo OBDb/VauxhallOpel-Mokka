@@ -1,0 +1,20 @@
+command_id: 6A2.682.22D8D0|fc=1
+test_cases:
+- expected_values:
+    MOKKA_DRIVE_MOTOR_TQ_ACT: 0
+  response: 6820562D8D00000
+- expected_values:
+    MOKKA_DRIVE_MOTOR_TQ_ACT: 14.9
+  response: 6820562D8D00095
+- expected_values:
+    MOKKA_DRIVE_MOTOR_TQ_ACT: 21.1
+  response: 6820562D8D000D3
+- expected_values:
+    MOKKA_DRIVE_MOTOR_TQ_ACT: 33.2
+  response: 6820562D8D0014C
+- expected_values:
+    MOKKA_DRIVE_MOTOR_TQ_ACT: 36.3
+  response: 6820562D8D0016B
+- expected_values:
+    MOKKA_DRIVE_MOTOR_TQ_ACT: 66.6
+  response: 6820562D8D0029A
